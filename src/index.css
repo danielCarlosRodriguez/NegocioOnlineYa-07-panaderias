@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Newsreader', ui-serif, Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #8d4b00;
+  --color-primary-dark: #6e3900;
+  --color-primary-container: #b15f00;
+  --color-primary-fixed: #ffdcc3;
+  --color-primary-fixed-dim: #ffb77d;
+  --color-inverse-primary: #ffb77d;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #fffbff;
+  --color-on-primary-fixed: #2f1500;
+  --color-on-primary-fixed-variant: #6e3900;
+  --color-secondary: #944a23;
+  --color-secondary-container: #fd9e70;
+  --color-secondary-fixed: #ffdbcc;
+  --color-secondary-fixed-dim: #ffb693;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #76340e;
+  --color-on-secondary-fixed: #351000;
+  --color-on-secondary-fixed-variant: #76330d;
+  --color-tertiary: #6e5e0d;
+  --color-tertiary-container: #bfab56;
+  --color-tertiary-fixed: #f9e287;
+  --color-tertiary-fixed-dim: #dcc66e;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #4b3f00;
+  --color-on-tertiary-fixed: #221b00;
+  --color-on-tertiary-fixed-variant: #534600;
+  --color-background: #faf9f6;
+  --color-on-background: #1a1c1a;
+  --color-surface: #faf9f6;
+  --color-surface-variant: #e3e2e0;
+  --color-surface-container: #efeeeb;
+  --color-surface-container-low: #f4f3f1;
+  --color-surface-container-high: #e9e8e5;
+  --color-surface-container-highest: #e3e2e0;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-dim: #dbdad7;
+  --color-surface-bright: #faf9f6;
+  --color-on-surface: #1a1c1a;
+  --color-on-surface-variant: #554336;
+  --color-outline: #887364;
+  --color-outline-variant: #dbc2b0;
+  --color-inverse-surface: #2f312f;
+  --color-inverse-on-surface: #f2f1ee;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+}
+
+button {
+  cursor: pointer;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}

@@ -1,0 +1,97 @@
+{
+  "negocio": {
+    "nombre": "Panadería",
+    "telefono": "+598 99 000 000",
+    "whatsapp": "59899000000",
+    "direccion": "Av. ejemplo 2000, Montevideo",
+    "direccionLinea2": "",
+    "mapLink": "https://maps.google.com",
+    "horario1": "Lun – sáb 7:00 – 20:00",
+    "horario2": "",
+    "horario3": "",
+    "instagram": "#",
+    "instagramHandle": "@panaderia"
+  },
+  "hero": {
+    "badge": "Desde 1924",
+    "titulo": "Tradición que se siente en cada bocado",
+    "descripcion": "Masa madre, harina orgánica y tiempo: hasta 72 h de fermentación lenta para un sabor profundo.",
+    "imagenFondo": "https://images.unsplash.com/photo-BxsGyQwjwaw?auto=format&fit=crop&w=1920&q=80"
+  },
+  "servicios": {
+    "titulo": "Recién salidos del horno",
+    "intro": "Cada mañana encendemos los hornos para el barrio.",
+    "imagen1": "https://images.unsplash.com/photo-V5rdyNo0C3k?auto=format&fit=crop&w=1200&q=80",
+    "imagen2": "https://images.unsplash.com/photo-RtRl6myuSuQ?auto=format&fit=crop&w=1200&q=80",
+    "imagen3": "https://images.unsplash.com/photo-lE5O9DktAQY?auto=format&fit=crop&w=1200&q=80",
+    "items": [
+      {
+        "titulo": "Pan de campo (masa madre)",
+        "precio": "$U 290",
+        "badge": "Clásico",
+        "badgeClass": "bg-tertiary-fixed-dim text-on-tertiary-fixed",
+        "texto": "Trigo orgánico, levadura salvaje y sal marina. Fermentación en frío 72 h."
+      },
+      {
+        "titulo": "Croissants de almendras",
+        "precio": "$U 180",
+        "badge": "Top ventas",
+        "badgeClass": "bg-secondary-fixed text-on-secondary-fixed",
+        "texto": "Manteca y crema de almendras casera, tostado final."
+      },
+      {
+        "titulo": "Galette de frutas",
+        "precio": "$U 220",
+        "badge": "Estacional",
+        "badgeClass": "bg-tertiary-container text-on-tertiary-container",
+        "texto": "Masa de manteca con frutas de estación. Ahora: ciruela y berries."
+      }
+    ]
+  },
+  "nosotros": {
+    "titulo": "El oficio, sin atajos",
+    "subtitulo": "Tiempo, tradición y materias primas de primera.",
+    "imagen1": "https://images.unsplash.com/photo-mqBN4Id83oI?auto=format&fit=crop&w=900&q=80",
+    "imagen2": "https://images.unsplash.com/photo-VWaJOmZEdb0?auto=format&fit=crop&w=900&q=80",
+    "pasos": [
+      {
+        "icono": "hourglass_top",
+        "colorClass": "bg-primary text-on-primary",
+        "titulo": "Fermentación lenta",
+        "texto": "Hasta 72 h de reposo para desarrollar sabor y digeribilidad."
+      },
+      {
+        "icono": "oven_gen",
+        "colorClass": "bg-secondary text-on-secondary",
+        "titulo": "Horno a piedra",
+        "texto": "Calor envolvente para corteza dorada y miga húmeda."
+      },
+      {
+        "icono": "eco",
+        "colorClass": "bg-tertiary-container text-on-tertiary-container",
+        "titulo": "Ingredientes locales",
+        "texto": "Harinas de molino y frutas de productores de confianza."
+      }
+    ]
+  },
+  "galeria": {
+    "titulo": "Galería",
+    "imagen1": "https://images.unsplash.com/photo-I0Vb0DejVZ0?auto=format&fit=crop&w=1200&q=80",
+    "imagen2": "https://images.unsplash.com/photo-JJSIg8xwKkQ?auto=format&fit=crop&w=1200&q=80"
+  },
+  "resenas": {
+    "cita1Texto": "El pan de masa madre es un ritual en casa: sabor profundo y corteza perfecta.",
+    "cita1Nombre": "Laura M.",
+    "cita1Subtitulo": "Vecina del barrio",
+    "cita2Texto": "Las medialunas me recuerdan a París: capas livianas y mucha manteca de verdad.",
+    "cita2Nombre": "Diego C.",
+    "imagenLateral": "https://images.unsplash.com/photo-B41fY4dhX18?auto=format&fit=crop&w=900&q=80"
+  },
+  "contacto": {
+    "tituloLateral": "Visitá la panadería",
+    "tituloForm": "Escribinos"
+  },
+  "footer": {
+    "sufijo": "Montevideo, Uruguay"
+  }
+}
